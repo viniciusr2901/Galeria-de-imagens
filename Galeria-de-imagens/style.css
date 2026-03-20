@@ -1,0 +1,31 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.galeria{
+    width: 600px;
+    margin: auto;
+}
+
+#imagemGrande{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.miniaturas{
+    margin-top: 10px;
+}
+
+.miniaturas img{
+    width: 120px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: transform 0.2s;
+}
+
+.miniaturas img:hover{
+    transform: scale(1.1);
+}
